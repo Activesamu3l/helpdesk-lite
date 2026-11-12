@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card shadow-sm p-4 mx-auto mt-4" style="max-width: 440px;">
+    <h4 class="mb-3 text-center">Portal Sign In</h4>
+    <form method="POST" novalidate>
+        {{ form.hidden_tag() }}
+        <div class="mb-3">
+            {{ form.username.label(class="form-label") }}
+            {{ form.username(class="form-control") }}
+            {% for error in form.username.errors %}
+                <small class="text-danger">{{ error }}</small>
+            {% endfor %}
+        </div>
+        <div class="mb-3">
+            {{ form.password.label(class="form-label") }}
+            {{ form.password(class="form-control") }}
+            {% for error in form.password.errors %}
+                <small class="text-danger">{{ error }}</small>
+            {% endfor %}
+        </div>
+        {{ form.submit(class="btn btn-primary w-100") }}
+    </form>
+    <hr>
+    <p class="text-center mb-1">
+        New employee? <a href="{{ url_for('register') }}">Create an account</a>
+    </p>
+    <small class="text-muted text-center d-block mt-2">
+        Demo: admin (AdminPass123!) | alice (Employee123!) | bob (Employee123!)
+    </small>
+</div>
+{% endblock %}
