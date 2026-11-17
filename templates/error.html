@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="alert alert-danger text-center p-5 shadow-sm">
+    <h2>Error {{ code }}</h2>
+    <p class="lead">{{ message }}</p>
+    <a href="{{ url_for('dashboard') }}" class="btn btn-dark mt-2">Return to Dashboard</a>
+</div>
+{% endblock %}
