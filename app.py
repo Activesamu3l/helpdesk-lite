@@ -219,6 +219,12 @@ def seed_initial_data():
         db.session.add_all([t1, t2])
         db.session.commit()
 
+@app.after_request
+def set_security_headers(response):
+    response.headers['X-Content-Type-Options'] = 'nosniff'
+    response.headers['X-Frame-Options'] = 'DENY'
+    return response
+
 if __name__ == '__main__':
     with app.app_context():
         db.create_all()
