@@ -3,8 +3,8 @@ from wtforms import StringField, PasswordField, TextAreaField, SelectField, Subm
 from wtforms.validators import DataRequired, Length, Regexp, AnyOf
 
 class LoginForm(FlaskForm):
-    username = StringField('Username', validators=[DataRequired(), Length(min=3, max=50)])
-    password = PasswordField('Password', validators=[DataRequired(), Length(min=8, max=128)])
+    username = StringField('Username', validators=[DataRequired(), Length(max=50)])
+    password = PasswordField('Password', validators=[DataRequired(), Length(max=128)])
     submit = SubmitField('Login')
 
 class RegisterForm(FlaskForm):
