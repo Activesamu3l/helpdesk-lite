@@ -51,7 +51,7 @@ Helpdesk Lite incorporates defense-in-depth controls across the presentation, co
 
 ---
 
-## T7. esting Process
+## 7. Testing Process
 
 Security verification combined automated **Static Application Security Testing (SAST)** with manual **Dynamic Application Security Testing (DAST)** and functional CRUD validation:
 
