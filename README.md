@@ -19,10 +19,55 @@ Helpdesk Lite is a multi-tiered enterprise web application built with Python and
 * `requirements.txt`: Pinned Python dependencies required to run and test the application.
 
 ## 4. Setup and Installation Instructions
-1. Clone the repository and navigate to the project root folder:
+
+### Prerequisites
+* Python 3.11 or higher
+* `pip` and `git`
+
+### Step-by-Step Local Installation
+
+1. **Clone the repository and navigate to the project root folder:**
    ```bash
-   git clone https://github.com/Activesamu3l/helpdesk-lite.git
+   git clone [https://github.com/Activesamu3l/helpdesk-lite.git](https://github.com/Activesamu3l/helpdesk-lite.git)
    cd helpdesk-lite
+   ```
+
+2. **Create and activate a virtual environment:**
+   * **macOS / Linux:**
+     ```bash
+     python3 -m venv venv
+     source venv/bin/activate
+     ```
+   * **Windows (PowerShell):**
+     ```powershell
+     python -m venv venv
+     .\venv\Scripts\Activate.ps1
+     ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Configure application settings:**
+   Set a secure random `SECRET_KEY` environment variable used by Flask to sign session cookies and CSRF tokens (if omitted, the application falls back to a local development key defined in `app.py`):
+   * **macOS / Linux:**
+     ```bash
+     export SECRET_KEY="replace-with-a-strong-random-key"
+     ```
+   * **Windows (PowerShell):**
+     ```powershell
+     $env:SECRET_KEY="replace-with-a-strong-random-key"
+     ```
+
+5. **Launch the application locally:**
+   ```bash
+   python app.py
+   ```
+   On first launch, the application automatically initialises the local SQLite database and seeds the demonstration accounts (`admin`, `alice`, and `bob`).
+
+6. **Access the portal:**
+   Open a browser and navigate to `http://127.0.0.1:5000`.
 
 ## 5. Usage Guidelines
 
