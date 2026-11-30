@@ -69,6 +69,8 @@ Helpdesk Lite is a multi-tiered enterprise web application built with Python and
 6. **Access the portal:**
    Open a browser and navigate to `http://127.0.0.1:5000`.
 
+---
+
 ## 5. Usage Guidelines
 
 ### Pre-Seeded Demo Accounts
